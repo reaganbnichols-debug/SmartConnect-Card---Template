@@ -1,0 +1,8 @@
+{
+  "name": "Reagan Nichols - Smart Digital Business Card",
+  "description": "Smart Digital Business Card for Reagan Nichols, Digital Strategist & AI Engineer at Rexus Digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
